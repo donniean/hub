@@ -8,4 +8,4 @@ set -x
 
 npx --yes skills@latest list --global
 
-npx --yes skills@latest update --global yes
+npx --yes skills@latest update --global --yes
