@@ -6,7 +6,7 @@ export PS4=$'\n+CMD [\D{%Y-%m-%dT%H:%M:%S%z}] [${BASH_SOURCE##*/}:${LINENO}] '
 
 set -x
 
-brew info codex
+brew info --cask codex
 
 type -a codex
 
@@ -22,7 +22,4 @@ bat --paging=never --style=full \
   "$HOME/.codex/config.toml" \
   "$HOME/.codex/AGENTS.md"
 
-npx --yes skills@latest list --global
 eza --oneline --all --group-directories-first --git-ignore "$HOME/.agents/skills/"
-
-npx --yes --package=@playwright/cli@latest playwright-cli --version
