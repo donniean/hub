@@ -12,10 +12,10 @@ type -a antigravity-cli
 
 agy --version
 
-agy agents
 agy models
+agy agents
 agy plugin list --json
-agy mcp list --json
+agy mcp list
 
 bat --paging=never --style=full \
   "$HOME/.gemini/config/config.json" \
