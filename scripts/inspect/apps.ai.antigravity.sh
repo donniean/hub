@@ -6,6 +6,7 @@ export PS4=$'\n+CMD [\D{%Y-%m-%dT%H:%M:%S%z}] [${BASH_SOURCE##*/}:${LINENO}] '
 
 set -x
 
+brew info --cask antigravity
 brew info --cask antigravity-cli
 
 type -a agy
