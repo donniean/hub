@@ -19,8 +19,9 @@ agy plugin list --json
 agy mcp list
 
 bat --paging=never --style=full \
+  "$HOME/.gemini/antigravity-cli/settings.json" \
   "$HOME/.gemini/config/config.json" \
   "$HOME/.gemini/config/mcp_config.json" \
-  "$HOME/.gemini/config/AGENTS.md"
+  "$HOME/.gemini/AGENTS.md"
 
 eza --oneline --all --group-directories-first --git-ignore "$HOME/.gemini/config/skills/"
