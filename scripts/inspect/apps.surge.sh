@@ -11,7 +11,7 @@ surge_cli="/Applications/Surge.app/Contents/Applications/surge-cli"
 "$surge_cli" status
 "$surge_cli" version
 "$surge_cli" environment
-"$surge_cli" dump summary
+"$surge_cli" summary
 
 "$surge_cli" module list
 "$surge_cli" feature list
