@@ -13,8 +13,8 @@ type -a agy
 
 agy --version
 
-agy models
-agy agents
+agy --project hub models
+agy --project hub agents
 agy plugin list --json
 agy mcp list
 
