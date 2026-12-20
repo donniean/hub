@@ -13,6 +13,8 @@ A public collection repository for personal use. It stores public material that 
 
 Review the script before running anything under `scripts/`. Update scripts may modify the local toolchain, switch branches in other local repositories, install dependencies, or delete local data.
 
+[`repos.sh`](scripts/update/repos.sh) and [`pnpm-refresh.sh`](scripts/update/pnpm-refresh.sh) expect the repositories listed in each script under `~/repos`. [`npm-global.sh`](scripts/update/npm-global.sh) also uses this directory as its working directory.
+
 Output from inspection scripts may include local environment details, account state, config paths, or other information that is not suitable for public sharing. Review and redact it before external reuse.
 
 ## Requirements

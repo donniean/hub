@@ -7,6 +7,7 @@
 
 ## Conventions
 
+- Use `~/repos` as shorthand in prose. In shell scripts and runnable examples, write paths as `"$HOME/repos"` so they expand inside double quotes and stay a single argument even when the path contains spaces.
 - When adding or changing import paths, resolve the edited file's effective `tsconfig.json` / `jsconfig.json`, following `extends` and using solution `references` to locate the leaf config. Reuse that result while the configuration is unchanged. Use relative paths within a feature/module/package and existing aliases across established boundaries only when the relevant tooling supports them.
 
 ## Scripts
