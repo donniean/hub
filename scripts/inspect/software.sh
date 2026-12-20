@@ -21,6 +21,6 @@ mas list
 
 eza --long --group-directories-first /Applications/
 
-if [[ -d "$HOME/Applications" ]]; then
-  eza --long --group-directories-first "$HOME/Applications/"
+if [[ -d ~/Applications ]]; then
+  eza --long --group-directories-first ~/Applications/
 fi

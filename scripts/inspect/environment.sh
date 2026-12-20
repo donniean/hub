@@ -27,9 +27,9 @@ $1 ~ /(TOKEN|SECRET|PASS(WOR)?D|API[_-]?KEY|PRIVATE[_-]?KEY|ACCESS[_-]?KEY|SESSI
 '
 
 bat --paging=never --style=full \
-  "$HOME/.zprofile" \
-  "$HOME/.zshenv" \
-  "$HOME/.zshrc"
+  ~/.zprofile \
+  ~/.zshenv \
+  ~/.zshrc
 
 brew config
 brew doctor

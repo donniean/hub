@@ -20,7 +20,7 @@ codex plugin list --json
 codex mcp list --json
 
 bat --paging=never --style=full \
-  "$HOME/.codex/config.toml" \
-  "$HOME/.codex/AGENTS.md"
+  ~/.codex/config.toml \
+  ~/.codex/AGENTS.md
 
-eza --oneline --all --group-directories-first --git-ignore "$HOME/.agents/skills/"
+eza --oneline --all --group-directories-first --git-ignore ~/.agents/skills/
